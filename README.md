@@ -5,8 +5,11 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?logo=opencv&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)
 ![Test Accuracy](https://img.shields.io/badge/MNIST%20Test%20Accuracy-99.13%25-15803D)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://codealphahandwrittendigitrecognition-kbe2r9eicy5sy3u5sikrbg.streamlit.app/)
 
 An end-to-end deep learning application for classifying handwritten digits (`0-9`) using a Convolutional Neural Network (CNN) trained on the MNIST dataset, paired with an OpenCV preprocessing pipeline and a custom-styled Streamlit web interface.
+
+**Live App:** [https://codealphahandwrittendigitrecognition-kbe2r9eicy5sy3u5sikrbg.streamlit.app/](https://codealphahandwrittendigitrecognition-kbe2r9eicy5sy3u5sikrbg.streamlit.app/)
 
 ---
 
